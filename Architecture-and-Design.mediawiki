@@ -1,0 +1,4 @@
+#### High Level Design
+
+![CodeTeller High Level Component Diagram](https://1drv.ms/u/s!Aur57CAI2lNYvQXInB4yHQu0Js0G)
+<img src="https://4hld5a.ch.files.1drv.com/y4mSimWe_as2xeBQR4AXF8x3DLLV6A_81oDPWnvu1P7IXgJrt6PEiuhihZBVV73OToilqKdOUljs1ZnFzJxe9Rl0tILnNsoAXFisLh8oA-x0DIbsocptNxENsQxJ0zWl2-rpHaJBrmlc22T5DAM68ZpwQXiQzPxjtjnntwByl3Rom2F2PiMYFi06L-QvpwWoogVhLPNakW_JRRgRaX5BnCgUw?width=917&height=1262&cropmode=none" width="917" height="1262" />
